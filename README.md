@@ -4,6 +4,8 @@ A management information system used by beach club staff to support their operat
 
 **C# · .NET 10 · ASP.NET Core · Blazor WebAssembly · EF Core · PostgreSQL**
 
+[![Verify domain sample](https://github.com/tanfani94/bagni-arzilla-portfolio/actions/workflows/verify.yml/badge.svg)](https://github.com/tanfani94/bagni-arzilla-portfolio/actions/workflows/verify.yml)
+
 The project originated as the case study for my Computer Engineering bachelor's thesis at the University of Bologna. It continues to evolve through operator use, maintenance and further validation. This portfolio repository presents a runnable selection of the system's domain code and tests, alongside an architecture overview and an engineering case study.
 
 ## Start here
