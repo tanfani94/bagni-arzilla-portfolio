@@ -1,0 +1,134 @@
+{
+  "project": "Bagni Arzilla",
+  "snapshotDate": "2026-12-05",
+  "applicationCommit": "9a22bcba848d069fa519b94c656fcd67ffd3c605",
+  "scope": "Selected domain snapshot; no operational repository history or runtime configuration",
+  "derivedFiles": [
+    {
+      "file": "src/Arzilla.Domain/Beach.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/Beach.cs",
+      "mode": "unchanged",
+      "sourceSha256": "7b1b679cb331aceffe031c7749effaae3ab7421ca91e4b01e2a86cecdb801325",
+      "sha256": "7b1b679cb331aceffe031c7749effaae3ab7421ca91e4b01e2a86cecdb801325"
+    },
+    {
+      "file": "src/Arzilla.Domain/BeachAccess.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/BeachAccess.cs",
+      "mode": "unchanged",
+      "sourceSha256": "3c495fb8484510fff18aebbf3c532e43467d98f6d2ad24954a552b520e40ac6b",
+      "sha256": "3c495fb8484510fff18aebbf3c532e43467d98f6d2ad24954a552b520e40ac6b"
+    },
+    {
+      "file": "src/Arzilla.Domain/Client.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/Client.cs",
+      "mode": "unchanged",
+      "sourceSha256": "e5f8c485e90b6031393690a13b856adc84d4f564c175698086d0c6bedab58758",
+      "sha256": "e5f8c485e90b6031393690a13b856adc84d4f564c175698086d0c6bedab58758"
+    },
+    {
+      "file": "src/Arzilla.Domain/Extra.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/Extra.cs",
+      "mode": "unchanged",
+      "sourceSha256": "54c7a4fe14f323d905c53d6d9d404745ea00a6816c335f033128acee270ddac2",
+      "sha256": "54c7a4fe14f323d905c53d6d9d404745ea00a6816c335f033128acee270ddac2"
+    },
+    {
+      "file": "src/Arzilla.Domain/Season.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/Season.cs",
+      "mode": "unchanged",
+      "sourceSha256": "3e18b51e452667ab9449d596ccee49d6f2bedbead6b61680431c360708be54a5",
+      "sha256": "3e18b51e452667ab9449d596ccee49d6f2bedbead6b61680431c360708be54a5"
+    },
+    {
+      "file": "src/Arzilla.Domain/SeasonalSheet.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/SeasonalSheet.cs",
+      "mode": "unchanged",
+      "sourceSha256": "a7da14cf0f0d4a39b3dae9a129ef083699b9462bc14e6a8f0b683da54a667964",
+      "sha256": "a7da14cf0f0d4a39b3dae9a129ef083699b9462bc14e6a8f0b683da54a667964"
+    },
+    {
+      "file": "src/Arzilla.Domain/SheetServices.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/SheetServices.cs",
+      "mode": "unchanged",
+      "sourceSha256": "1c1197833d6ec43c38097110b0ce9fad5d1a77d2e6bab54b87a62f0491448229",
+      "sha256": "1c1197833d6ec43c38097110b0ce9fad5d1a77d2e6bab54b87a62f0491448229"
+    },
+    {
+      "file": "src/Arzilla.Domain/Sport.cs",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/Sport.cs",
+      "mode": "unchanged",
+      "sourceSha256": "043cd3e1dc0a5e7828b9cc3570e224b5eb7b5f332d35ab35f033a28ea80ce94f",
+      "sha256": "043cd3e1dc0a5e7828b9cc3570e224b5eb7b5f332d35ab35f033a28ea80ce94f"
+    },
+    {
+      "file": "src/Arzilla.Domain/Arzilla.Domain.csproj",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/Arzilla.Domain.csproj",
+      "mode": "unchanged",
+      "sourceSha256": "8d654c44b7bebb6b31a9f2f606927f45b5072193adc4eef8cce3f3cf3b278df3",
+      "sha256": "8d654c44b7bebb6b31a9f2f606927f45b5072193adc4eef8cce3f3cf3b278df3"
+    },
+    {
+      "file": "src/Arzilla.Domain/packages.lock.json",
+      "source": "Gestionale-Bagni-Arzilla/src/Arzilla.Domain/packages.lock.json",
+      "mode": "unchanged",
+      "sourceSha256": "a29c6aa8cfb81874ff8bb78dc369d7416f28c9b8cc47e99592bfc019b20c41eb",
+      "sha256": "a29c6aa8cfb81874ff8bb78dc369d7416f28c9b8cc47e99592bfc019b20c41eb"
+    },
+    {
+      "file": "global.json",
+      "source": "Gestionale-Bagni-Arzilla/global.json",
+      "mode": "unchanged",
+      "sourceSha256": "3f9b8063fdc946bf82db965d9a228d4ea581390f83680ee3b952fb0ec00b2cf3",
+      "sha256": "3f9b8063fdc946bf82db965d9a228d4ea581390f83680ee3b952fb0ec00b2cf3"
+    },
+    {
+      "file": "Directory.Build.props",
+      "source": "Gestionale-Bagni-Arzilla/Directory.Build.props",
+      "mode": "unchanged",
+      "sourceSha256": "e12bdb14ecd296e46a21c6faa0d8d6ede284e01c52855c5da2b23b1a1d5f4402",
+      "sha256": "e12bdb14ecd296e46a21c6faa0d8d6ede284e01c52855c5da2b23b1a1d5f4402"
+    },
+    {
+      "file": "tests/Arzilla.Domain.Tests/SheetDomainTests.cs",
+      "source": "Gestionale-Bagni-Arzilla/tests/Arzilla.Tests/SheetDomainTests.cs",
+      "mode": "unchanged",
+      "sourceSha256": "da31c1efe267df468426f882b4a3fd26f6426d6e4e1d71c9a904ee73a12eb841",
+      "sha256": "da31c1efe267df468426f882b4a3fd26f6426d6e4e1d71c9a904ee73a12eb841"
+    },
+    {
+      "file": "tests/Arzilla.Domain.Tests/DomainTests.cs",
+      "source": "Gestionale-Bagni-Arzilla/tests/Arzilla.Tests/DomainTests.cs",
+      "mode": "infrastructure import and layout test omitted",
+      "sourceSha256": "5ea417e2ce4552e2f5f9d104c61e4ba6950a1cea221177ad96f1dd5f598e253b",
+      "sha256": "f23f67c6a326c2375bee1b7ff2e6cad888d9357f98cfdbc2f341bf93b8559ff5"
+    },
+    {
+      "file": "tests/Arzilla.Domain.Tests/SheetServiceDomainTests.cs",
+      "source": "Gestionale-Bagni-Arzilla/tests/Arzilla.Tests/SheetServiceTests.cs",
+      "mode": "pure-domain class extracted unchanged",
+      "sourceSha256": "91c0df4fe95a862b7a4cb26882bcea7e914592e72281243b2ce38694ff030b05",
+      "sha256": "a9ad04cc55e15996eb587ce96a3f7d89640eea929aa0ca4939a1df3a8ff77578"
+    },
+    {
+      "file": "docs/images/beach-test-environment.png",
+      "source": "Gestionale-Bagni-Arzilla/docs/evidenze/riordino-blazor-20261012/piantina.png",
+      "mode": "unchanged historical local test screenshot",
+      "sourceSha256": "fe95cef168a55f49a7f8529321acd5b3f4618ebe18e9659dadaf41c9968825b1",
+      "sha256": "fe95cef168a55f49a7f8529321acd5b3f4618ebe18e9659dadaf41c9968825b1"
+    }
+  ],
+  "portfolioFiles": [
+    "README.md",
+    "docs/architecture.md",
+    "docs/case-study.md",
+    "docs/source-notes.md",
+    "docs/validation.md",
+    "samples/Arzilla.Example/Program.cs",
+    "tests/Arzilla.Domain.Tests/SportDomainTests.cs"
+  ],
+  "sportTestOrigin": {
+    "source": "Gestionale-Bagni-Arzilla/tests/Arzilla.Tests/SportTests.cs",
+    "method": "DomainValidatesBookerGridSurfaceAndPriceReset",
+    "adaptation": "Uses fixed in-memory inputs; additional overlap-boundary examples"
+  }
+}

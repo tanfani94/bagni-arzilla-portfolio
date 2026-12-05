@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Arzilla.Domain/Arzilla.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Arzilla.Domain.Tests/Arzilla.Domain.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Arzilla.Example/Arzilla.Example.csproj" />
+  </Folder>
+</Solution>
